@@ -1,0 +1,8 @@
+Table,Column,Type,Description
+fact_sales_model,TransactionID,Integer,Unique transaction identifier
+fact_sales_model,Date,Date,Transaction date
+fact_sales_model,Revenue,Decimal,Total revenue (Quantity × UnitPrice)
+fact_sales_model,Margin,Decimal,Profit margin (Revenue - Cost)
+fact_sales_model,MarginPercent,Decimal,Margin as percentage of revenue
+products,SeasonalPeak,String,Peak sales quarter (Q1-Q4)
+countries,MarketType,String,Developed or Emerging market

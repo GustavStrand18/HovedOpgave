@@ -1,0 +1,47 @@
+CountryCode,CountryName,Region,MarketType
+US,United States,Americas,Developed
+CA,Canada,Americas,Developed
+BR,Brazil,Americas,Emerging
+MX,Mexico,Americas,Emerging
+AR,Argentina,Americas,Emerging
+DE,Germany,Europe,Developed
+FR,France,Europe,Developed
+UK,United Kingdom,Europe,Developed
+IT,Italy,Europe,Developed
+ES,Spain,Europe,Developed
+DK,Denmark,Europe,Developed
+SE,Sweden,Europe,Developed
+NO,Norway,Europe,Developed
+NL,Netherlands,Europe,Developed
+BE,Belgium,Europe,Developed
+CN,China,Asia,Emerging
+JP,Japan,Asia,Developed
+IN,India,Asia,Emerging
+KR,South Korea,Asia,Developed
+SG,Singapore,Asia,Developed
+MY,Malaysia,Asia,Emerging
+TH,Thailand,Asia,Emerging
+ID,Indonesia,Asia,Emerging
+AU,Australia,Oceania,Developed
+NZ,New Zealand,Oceania,Developed
+ZA,South Africa,Africa,Emerging
+NG,Nigeria,Africa,Emerging
+EG,Egypt,Africa,Emerging
+KE,Kenya,Africa,Emerging
+SA,Saudi Arabia,Middle East,Emerging
+AE,UAE,Middle East,Developed
+IL,Israel,Middle East,Developed
+TR,Turkey,Europe/Asia,Emerging
+PL,Poland,Europe,Emerging
+CZ,Czech Republic,Europe,Emerging
+HU,Hungary,Europe,Emerging
+PT,Portugal,Europe,Developed
+IE,Ireland,Europe,Developed
+CH,Switzerland,Europe,Developed
+AT,Austria,Europe,Developed
+FI,Finland,Europe,Developed
+GR,Greece,Europe,Emerging
+CL,Chile,Americas,Emerging
+CO,Colombia,Americas,Emerging
+PE,Peru,Americas,Emerging
+VE,Venezuela,Americas,Emerging
